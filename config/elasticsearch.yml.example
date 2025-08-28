@@ -79,8 +79,8 @@
 #
 #
 ## The amount of time to wait between requests after a failure occurs.
-##    Default: 2000
-#elasticsearch.delay_on_retry: 10000
+##    Default: 2
+#elasticsearch.delay_on_retry: 2
 #
 #
 ## Whether to reload connections (refresh node list) after a connection failure.
